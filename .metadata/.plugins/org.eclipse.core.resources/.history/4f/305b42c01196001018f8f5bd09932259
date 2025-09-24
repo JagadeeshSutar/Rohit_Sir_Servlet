@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<form action="hiddenFormField">
+		
+		<input type="hidden" name="age" value="25">
+		<label for="name">Name :</label>
+		<input type="text" name="name" placeholder="Enter your name">
+		<label for="salary">Name :</label>
+		<input type="text" name="salary" placeholder="Enter your salary">
+		<input type="submit">
+	</form>
+</body>
+</html>

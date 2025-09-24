@@ -1,0 +1,5 @@
+package send_redirect_method;
+
+public class RedirectServlet {
+
+}

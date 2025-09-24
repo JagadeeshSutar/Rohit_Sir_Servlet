@@ -1,0 +1,14 @@
+package http_session;
+
+import javax.servlet.annotation.WebServlet;
+import javax.servlet.http.HttpServlet;
+import javax.servlet.http.HttpServletRequest;
+import javax.servlet.http.HttpServletResponse;
+
+@WebServlet("/login")
+public class Login extends HttpServlet{
+	public void doGet(HttpServletRequest req, HttpServletResponse res) {
+		String username = req.getParameter("username");
+		String password = req.getParameter("password");
+	}
+}

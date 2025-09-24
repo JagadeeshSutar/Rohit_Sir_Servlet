@@ -1,0 +1,6 @@
+<html>
+	<body>
+		<% String name = (String)request.getAttribute("name")%>
+		
+	</body>
+</html>

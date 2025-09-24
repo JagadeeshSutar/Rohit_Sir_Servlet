@@ -1,0 +1,31 @@
+package request_dispatcher_using_forward_method;
+
+import java.io.PrintWriter;
+
+import javax.servlet.annotation.WebServlet;
+import javax.servlet.http.HttpServletRequest;
+import javax.servlet.http.HttpServletResponse;
+
+@WebServlet("/bmiResult")
+public class BMIResult {
+	public void doPost(HttpServletRequest req,HttpServletResponse res) {
+		double BMI = Double.parseDouble(req.getParameter("value"));
+		double height = Double.parseDouble(req.getParameter("height"));
+		double weight = Double.parseDouble(req.getParameter("weight"));
+		String result="";
+		
+		if(BMI<18) {
+			result = "User wieght";
+		}else if(BMI >=10 && BMI <= 25) {
+			result = "Normal";
+			
+		}else if(BMI >25 && BMI<=30) {
+			result = "Over weight";
+		}else {
+			result = "Obese";
+		}
+		
+		PrintWriter pw = res.getWriter();
+		
+	}
+}

@@ -1,0 +1,8 @@
+<html>
+	<body>
+		<jsp:forwar page="action_forward.jsp">
+			<jsp:param name="username" value="Rohit"/>
+		</jsp:forwar>
+		
+	</body>
+</html>

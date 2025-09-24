@@ -1,0 +1,5 @@
+package request_dispatcher_using_forward_method;
+
+public class CalculateBMI {
+
+}

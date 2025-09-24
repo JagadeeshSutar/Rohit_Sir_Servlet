@@ -1,0 +1,19 @@
+package implicitRequest;
+
+import java.io.IOException;
+
+import javax.servlet.RequestDispatcher;
+import javax.servlet.ServletException;
+import javax.servlet.annotation.WebServlet;
+import javax.servlet.http.HttpServletRequest;
+import javax.servlet.http.HttpServletResponse;
+
+@WebServlet("/request")
+public class ImplicitRequest {
+	public void doGet(HttpServletRequest req,HttpServletResponse res) throws ServletException, IOException {
+		RequestDispatcher rd = req.getRequestDispatcher("implicitRequest.jsp");
+		req.setAttribute("name", "Rohit");
+		req.setAttribute("age", 2);
+		rd.forward(req, res);
+	}
+}

@@ -1,0 +1,11 @@
+<html>
+	<body>
+		//declaration
+		<%! int add(int a , int b){
+			return a+b;
+		}
+			
+			%>
+		}
+	</body>
+</html>

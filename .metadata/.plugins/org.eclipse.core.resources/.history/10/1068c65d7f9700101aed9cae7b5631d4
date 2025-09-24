@@ -1,0 +1,13 @@
+//page directive
+<%@ page import="java.util.Date" %>
+<%@ talib uri="http://java.sun.com/jsp/jstL/core" prefix="c"%>
+<%@ include file="directive_include.jsp" %>
+
+<html>
+	<body>
+		//Expression from scriptin tags
+		<h1>Current date : <%= new Date() %></h1>
+		<c:set var="name" value="Rohit"/>
+		<h1>Hello, <c:cout value="${name}"/></h1>
+	</body>
+</html>

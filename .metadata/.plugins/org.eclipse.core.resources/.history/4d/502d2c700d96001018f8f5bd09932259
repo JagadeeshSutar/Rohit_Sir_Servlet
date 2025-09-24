@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app
+    version="4.0"
+    xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+    xmlns:javaee="http://xmlns.jcp.org/xml/ns/javaee"
+    xmlns:xml="http://www.w3.org/XML/1998/namespace"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd">
+  <display-name>Archetype Created Web Application</display-name>
+  
+  <context-param>
+  	<param-name>url</param-name>
+  	<param-value>jdbc:postgresql://localhost:5432</param-value>
+  </context-param>
+  <context-param>
+  	<param-name>username</param-name>
+  	<param-value>postgres</param-value>
+  </context-param>
+  
+  <servlet>
+  	<servlet-name>Demo</servlet-name>
+  	<servlet-class>servlet_config.ServletConfigDemo</servlet-class>
+  	<init-param>
+  		<param-name>name</param-name>
+  		<param-value>Jagadeesh</param-value>
+  	</init-param>
+  	<init-param>
+  		<param-name>age</param-name>
+  		<param-value>22</param-value>
+  	</init-param>
+  </servlet>
+  <servlet-mapping>
+  	<servlet-name>Demo</servlet-name>
+  	<url-pattern>/servletConfigDemo</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+  	<servlet-name>Test</servlet-name>
+  	<servlet-class>servlet_config.ServletConfigTest</servlet-class>
+  	<init-param>
+  		<param-name>name</param-name>
+  		<param-value>Jagadeesh</param-value>
+  	</init-param>
+  	<init-param>
+  		<param-name>age</param-name>
+  		<param-value>22</param-value>
+  	</init-param>
+  </servlet>
+  <servlet-mapping>
+  	<servlet-name>Test</servlet-name>
+  	<url-pattern>/servletConfigTest</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+  	<servlet-name>GetMethod</servlet-name>
+  	<servlet-class>read_form_data_using_get_method.ReadData</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  	<servlet-name>GetMethod</servlet-name>
+  	<url-pattern>/read</url-pattern>
+  </servlet-mapping>
+</web-app>

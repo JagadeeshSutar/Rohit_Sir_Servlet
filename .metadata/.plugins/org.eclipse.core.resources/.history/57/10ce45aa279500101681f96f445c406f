@@ -1,0 +1,8 @@
+package request_dispatcher_using_forward_method;
+
+import javax.servlet.annotation.WebServlet;
+
+@WebServlet("/bmiResult")
+public class BMIResult {
+
+}

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename Java project &apos;reading_form_data&apos; to &apos;servlet-concepts&apos;&#x0D;&#x0A;- Original element: &apos;reading_form_data&apos;&#x0D;&#x0A;- Renamed element: &apos;reading_form_data&apos;&#x0D;&#x0A;- Update references to refactored element" description="Rename Java project &apos;reading_form_data&apos;" flags="7" id="org.eclipse.jdt.ui.rename.java.project" input="=reading_form_data" name="servlet-concepts" references="true" stamp="1758263682599" version="1.0"/>
+</session>
